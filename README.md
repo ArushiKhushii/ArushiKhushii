@@ -29,7 +29,7 @@ Passionate about coding, exploring new technologies, and turning creative ideas 
 - 🌐 Web Development Projects
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=alamimran613=radical&no-frame=false&no-bg=false&margin-w=4)
+[![trophy](https://github-profile-trophy.vercel.app/?username=ArushiKhushii&theme=radical)](https://github.com/ryo-ma/github-profile-trophy)
 
 <!-- Snake Game Repo View -->
 
